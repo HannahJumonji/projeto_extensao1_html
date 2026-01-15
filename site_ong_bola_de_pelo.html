@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONG Bola de Pelo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #ff8c42;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #ffb703;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #333;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff8c42;
+    }
+    .gatos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .gato-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .gato-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .contato {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    .botao {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #25d366;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ONG Bola de Pelo</h1>
+    <p>Cuidando de gatos com amor e responsabilidade</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre a ONG</a>
+    <a href="#adocao">Gatos para Adoção</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Quem Somos</h2>
+    <p>
+      A ONG <strong>Bola de Pelo</strong> é um espaço dedicado ao resgate, cuidado e proteção de gatos.
+      Nosso trabalho envolve acolhimento, tratamento veterinário, castração e preparação dos gatos
+      para adoção responsável.
+    </p>
+    <p>
+      Acreditamos que todo gato merece um lar seguro, carinho e qualidade de vida.
+    </p>
+  </section>
+
+  <section id="adocao">
+    <h2>Gatos para Adoção</h2>
+    <div class="gatos">
+      <div class="gato-card">
+        <img src="https://placekitten.com/300/200" alt="Gato para adoção" />
+        <h3>Mingau</h3>
+        <p>Filhote, dócil e brincalhão.</p>
+      </div>
+      <div class="gato-card">
+        <img src="https://placekitten.com/301/200" alt="Gato para adoção" />
+        <h3>Luna</h3>
+        <p>Calma, carinhosa e castrada.</p>
+      </div>
+      <div class="gato-card">
+        <img src="https://placekitten.com/302/200" alt="Gato para adoção" />
+        <h3>Tom</h3>
+        <p>Curioso, saudável e vacinado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <div class="contato">
+      <p>Email: <strong>contato@boladepelo.org</strong></p>
+      <p>WhatsApp: <strong>(11) 99999-9999</strong></p>
+      <a class="botao" href="https://wa.me/5511999999999" target="_blank">Falar no WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 ONG Bola de Pelo - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
